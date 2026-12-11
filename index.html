@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The World of Music</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: "Trebuchet MS", system-ui, sans-serif; margin: 0; line-height: 1.7; background: #fff6fb; color: #261b4f; }
+    header { text-align: center; padding: 56px 20px; color: #fff; background: linear-gradient(135deg, #6a2fd1, #d6337f, #f08a24); }
+    h1 { margin: 0; font-size: clamp(2.2rem, 8vw, 4rem); line-height: 1.1; }
+    main { max-width: 900px; margin: auto; padding: 24px; }
+    h2 { color: #6a2fd1; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+    figure { margin: 0; padding: 16px; border-radius: 20px; text-align: center; background: #ffe3a8; }
+    figure:nth-child(2) { background: #c9e8ff; }
+    figure:nth-child(3) { background: #ffd0e2; }
+    figure:nth-child(4) { background: #cdf2d4; }
+    svg { width: 100%; height: 140px; stroke: #261b4f; stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+    ul { background: #fff; padding: 16px 16px 16px 36px; border-radius: 16px; border-left: 8px solid #d6337f; }
+    footer { text-align: center; padding: 20px; background: #261b4f; color: #fff; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎵 The World of Music 🎶</h1>
+    <p>Sounds that make us dance, think and feel.</p>
+  </header>
+  <main>
+  <p>Music is the art of arranging sounds in time. People use it to celebrate, to relax, to focus and to share how they feel.</p>
+
+  <h2>Meet the instruments</h2>
+  <div class="grid">
+    <figure><svg viewBox="0 0 120 120" role="img" aria-label="Guitar"><g transform="rotate(35 60 60)"><rect x="55" y="4" width="10" height="55" fill="#8a4b22"/><circle cx="60" cy="62" r="20" fill="#f08a24"/><circle cx="60" cy="88" r="27" fill="#f08a24"/><circle cx="60" cy="76" r="9" fill="#261b4f"/><path d="M60 8V98M50 98H70" fill="none"/></g></svg><figcaption><b>Guitar</b>: strings you strum or pluck.</figcaption></figure>
+    <figure><svg viewBox="0 0 120 120" role="img" aria-label="Piano keyboard"><rect x="8" y="30" width="104" height="65" fill="#fff"/><path d="M25 30V95M43 30V95M60 30V95M77 30V95M95 30V95"/><path d="M25 30V65M43 30V65M77 30V65M95 30V65" stroke-width="11"/></svg><figcaption><b>Piano</b>: keys that make hammers hit strings.</figcaption></figure>
+    <figure><svg viewBox="0 0 120 120" role="img" aria-label="Drum with sticks"><path d="M18 52V90C18 112 102 112 102 90V52" fill="#d6337f"/><ellipse cx="60" cy="52" rx="42" ry="15" fill="#fff"/><path d="M20 12L55 50M100 12L65 50" fill="none" stroke-width="6"/></svg><figcaption><b>Drum</b>: keeps the beat.</figcaption></figure>
+    <figure><svg viewBox="0 0 120 120" role="img" aria-label="Flute"><g transform="rotate(-28 60 60)"><rect x="4" y="51" width="112" height="18" rx="9" fill="#e0b15a"/><path d="M22 60h1M50 60h1M64 60h1M78 60h1M92 60h1M104 60h1" stroke-width="8"/></g></svg><figcaption><b>Flute</b>: music made with your breath.</figcaption></figure>
+  </div>
+
+  <h2>The building blocks</h2>
+  <ul>
+    <li><b>Melody:</b> the tune you can hum.</li>
+    <li><b>Rhythm:</b> the pattern of beats you tap your foot to.</li>
+    <li><b>Harmony:</b> different notes sounding together.</li>
+  </ul>
+
+  <h2>Popular styles</h2>
+  <ul>
+    <li><b>Classical:</b> composed music, often played by an orchestra. In India, the two main traditions are Hindustani and Carnatic.</li>
+    <li><b>Folk:</b> songs passed down through generations, such as Punjab's Bhangra music.</li>
+    <li><b>Pop:</b> catchy songs made for a wide audience.</li>
+    <li><b>Hip hop:</b> rapping over strong beats.</li>
+  </ul>
+
+  <h2>Why music matters</h2>
+  <p>A song can bring back a memory, give you energy for a workout or keep you company on a long journey. It also brings people together, even when they speak different languages.</p>
+
+  </main>
+  <footer>Made by Jasmeen</footer>
+</body>
+</html>
